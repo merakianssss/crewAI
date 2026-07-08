@@ -104,7 +104,7 @@ mcp = [
     "mcpadapt>=0.1.9",
 ]
 stagehand = [
-    "stagehand>=0.4.1",
+    "stagehand>=3.21.0",
 ]
 github = [
     "gitpython>=3.1.41,<4",

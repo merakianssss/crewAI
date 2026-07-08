@@ -94,7 +94,7 @@ apify = [
 ]
 
 databricks-sdk = [
-    "databricks-sdk>=0.46.0",
+    "databricks-sdk>=0.120.0",
 ]
 couchbase = [
     "couchbase>=4.3.5",
